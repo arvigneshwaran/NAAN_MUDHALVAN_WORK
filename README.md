@@ -1,17 +1,19 @@
-# TechShop - Premium Product Catalog
+# TechShop — Responsive E-commerce Product Catalog
 
-This is a demo e-commerce product catalog built using **HTML, CSS, and JavaScript**.  
-It includes features like:
-- Product filtering by category, price, brand, rating, and availability
-- Sorting (price, rating, newest, featured)
-- Responsive design with modern UI
+A responsive product catalog front end built with **HTML, CSS and vanilla JavaScript**, created as part of the Naan Mudhalvan skill-development program.
 
-## How to Run
-1. Clone or download this repository.
-2. Open `index.html` in your browser.
+## Features
+- Filter products by category, price range, brand, rating and availability
+- Sort by price, rating, newest or featured
+- Responsive, mobile-friendly layout with a modern UI
+- No frameworks or build step — runs directly in the browser
 
-## Preview
-A static demo showcasing an online shop layout.
+## Tech stack
+HTML5 · CSS3 · JavaScript (ES6)
 
----
-Made for educational/demo purposes.
+## Run locally
+1. Clone the repository: `git clone https://github.com/arvigneshwaran/NAAN_MUDHALVAN_WORK.git`
+2. Open `index.html` in any modern browser.
+
+## Author
+**A R Vigneshwaran** — [Portfolio](https://arvigneshwaran.github.io) · a.r.vigneshwaran359@gmail.com
